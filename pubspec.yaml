@@ -1,0 +1,30 @@
+name: eboutikoo
+description: Bon Prix Shop - Pi bon pri sou mache a
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Sa a enpòtan pou sove pwodwi nan panier a
+  shared_preferences: ^2.2.2
+
+  # Pou ikon bèl nan aplikasyon an
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Si ou gen foto ou vle mete nan aplikasyon an, 
+  # w ap retire kòmantè (#) nan liy anba yo:
+  # assets:
+  #   - assets/images/logo_bonprix.png
